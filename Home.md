@@ -1,3 +1,5 @@
 Welcome to the beautiful_pattern wiki!
 
-* [Event-driven architecture](Event-driven-architecture)
+# Architecture Pattern
+* [Event-Driven Architecture](Event-Driven-Architecture)
+* [Pipe and filter Architecture](Pipe-Filter-Architecture)
