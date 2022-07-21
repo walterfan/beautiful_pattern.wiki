@@ -1,5 +1,9 @@
 Welcome to the beautiful_pattern wiki!
 
+# Architecture Principle
+
+* [OOP Principle](oop-principle)
+
 # Architecture Pattern
 * [Event-Driven Architecture](Event-Driven-Architecture)
 * [Pipe and filter Architecture](Pipe-Filter-Architecture)
