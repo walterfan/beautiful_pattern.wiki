@@ -13,7 +13,7 @@ Welcome to the beautiful_pattern wiki!
 * Interceptor
 * MVC
 
-# Concurrency pattern
+# [Concurrency pattern](concurrency-pattern)
 * [Reactor]
 * [Proactor]
 * Active object
