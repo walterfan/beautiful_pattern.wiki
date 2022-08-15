@@ -38,7 +38,7 @@ Strangler 模式意味着通过使用新的微服务逐步替换特定功能，�
 A circular dependency is defined as a relationship between two or more application modules that are codependent. 
 Circular dependencies in a microservices-based application can hurt the ability of services to scale or independently deploy, as well as violate the Circular Dependencies Principle
 
-## Best Practices
+# Best Practices
 
 1. Domain Driven Design
 2. Database per Microservice
