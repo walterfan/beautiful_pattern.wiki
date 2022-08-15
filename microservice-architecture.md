@@ -52,4 +52,5 @@ Circular dependencies in a microservices-based application can hurt the ability 
 10. Organizational Considerations
 
 # Reference
-* https://towardsdatascience.com/effective-microservices-10-best-practices-c6e4ba0c6ee2
+* [Microservice Architecture and its 10 Most Important Design Patterns](https://towardsdatascience.com/microservice-architecture-and-its-10-most-important-design-patterns-824952d7fa41)
+* [Effective Microservices: 10 Best Practices](https://towardsdatascience.com/effective-microservices-10-best-practices-c6e4ba0c6ee2)
