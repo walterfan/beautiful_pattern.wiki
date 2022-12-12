@@ -34,21 +34,21 @@ Flagger can run automated application analysis, testing, promotion and rollback 
 
 * Canary (progressive traffic shifting)
 
-- [Istio (opens new window)](https://docs.flagger.app/tutorials/istio-progressive-delivery), [Linkerd (opens new window)](https://docs.flagger.app/tutorials/linkerd-progressive-delivery), [App Mesh (opens new window)](https://docs.flagger.app/tutorials/appmesh-progressive-delivery), [Open Service Mesh (opens new window)](https://docs.flagger.app/tutorials/osm-progressive-delivery), [Kuma Service Mesh(opens new window)](https://docs.flagger.app/tutorials/kuma-progressive-delivery)
-- [Contour (opens new window)](https://docs.flagger.app/tutorials/contour-progressive-delivery), [Gloo (opens new window)](https://docs.flagger.app/tutorials/gloo-progressive-delivery), [NGINX (opens new window)](https://docs.flagger.app/tutorials/nginx-progressive-delivery), [Skipper (opens new window)](https://docs.flagger.app/tutorials/skipper-progressive-delivery), [Traefik(opens new window)](https://docs.flagger.app/tutorials/traefik-progressive-delivery)
+  - [Istio (opens new window)](https://docs.flagger.app/tutorials/istio-progressive-delivery), [Linkerd (opens new window)](https://docs.flagger.app/tutorials/linkerd-progressive-delivery), [App Mesh (opens new window)](https://docs.flagger.app/tutorials/appmesh-progressive-delivery), [Open Service Mesh (opens new window)](https://docs.flagger.app/tutorials/osm-progressive-delivery), [Kuma Service Mesh(opens new window)](https://docs.flagger.app/tutorials/kuma-progressive-delivery)
+  - [Contour (opens new window)](https://docs.flagger.app/tutorials/contour-progressive-delivery), [Gloo (opens new window)](https://docs.flagger.app/tutorials/gloo-progressive-delivery), [NGINX (opens new window)](https://docs.flagger.app/tutorials/nginx-progressive-delivery), [Skipper (opens new window)](https://docs.flagger.app/tutorials/skipper-progressive-delivery), [Traefik(opens new window)](https://docs.flagger.app/tutorials/traefik-progressive-delivery)
 
 * A/B Testing (HTTP headers and cookies traffic routing)
 
-- [Istio (opens new window)](https://docs.flagger.app/tutorials/istio-ab-testing), [App Mesh (opens new window)](https://docs.flagger.app/tutorials/appmesh-progressive-delivery#a-b-testing), [Contour (opens new window)](https://docs.flagger.app/tutorials/contour-progressive-delivery#a-b-testing), [NGINX(opens new window)](https://docs.flagger.app/tutorials/nginx-progressive-delivery#a-b-testing)
+  - [Istio (opens new window)](https://docs.flagger.app/tutorials/istio-ab-testing), [App Mesh (opens new window)](https://docs.flagger.app/tutorials/appmesh-progressive-delivery#a-b-testing), [Contour (opens new window)](https://docs.flagger.app/tutorials/contour-progressive-delivery#a-b-testing), [NGINX(opens new window)](https://docs.flagger.app/tutorials/nginx-progressive-delivery#a-b-testing)
 
 * Blue/Green (traffic switching and mirroring)
 
-- [Kubernetes CNI (opens new window)](https://docs.flagger.app/tutorials/kubernetes-blue-green), [Istio (opens new window)](https://docs.flagger.app/tutorials/istio-progressive-delivery#traffic-mirroring), Linkerd, App Mesh, OSM, Kuma, Contour, Gloo, NGINX, Skipper, Traefik
+  - [Kubernetes CNI (opens new window)](https://docs.flagger.app/tutorials/kubernetes-blue-green), [Istio (opens new window)](https://docs.flagger.app/tutorials/istio-progressive-delivery#traffic-mirroring), Linkerd, App Mesh, OSM, Kuma, Contour, Gloo, NGINX, Skipper, Traefik
 
 Flagger's application analysis can be extended with metric queries targeting Prometheus, Datadog, CloudWatch, New Relic, Graphite, Dynatrace, InfluxDB and Google Cloud Monitoring (Stackdriver).
 
 Flagger can be configured to [send notifications (opens new window)](https://docs.flagger.app/usage/alerting)to Slack, Microsoft Teams, Discord and Rocket. It will post messages when a deployment has been initialised, when a new revision has been detected and if the canary analysis failed or succeeded.
 
-[gitops](https://flagger.app/#gitops)
+[gitops](https://flagger.app/#gitops):
 
 <img width="989" alt="image" src="https://user-images.githubusercontent.com/260126/206946846-ee36b585-fd78-4b3c-b69c-52d2fd55609f.png">
