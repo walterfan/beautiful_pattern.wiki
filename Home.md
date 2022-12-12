@@ -31,3 +31,6 @@ Welcome to the beautiful_pattern wiki!
 * Scheduler
 * Thread pool
 * Thread-local storage
+
+# Devops Pattern
+[Canary](canary)
