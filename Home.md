@@ -15,8 +15,8 @@ Welcome to the beautiful_pattern wiki!
 * MVC
 
 # [Concurrency pattern](concurrency-pattern)
-* [Reactor]
-* [Proactor]
+* [Reactor](reactor)
+* [Proactor](proactor)
 * Active object
 * Balking
 * Barrier
@@ -32,5 +32,5 @@ Welcome to the beautiful_pattern wiki!
 * Thread pool
 * Thread-local storage
 
-# Devops Pattern
-[Canary](canary)
+# DevOps Pattern
+* [Canary](canary)
