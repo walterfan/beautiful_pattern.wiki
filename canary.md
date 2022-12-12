@@ -27,6 +27,6 @@ We can use Istio's traffic management capabilities:
 * [Destination Rule](https://istio.io/latest/docs/reference/config/networking/destination-rule/): This is used to configure how a client in the mesh interacts with your service. It's used for configuring TLS settings of [your sidecar](https://istio.io/latest/docs/reference/config/networking/sidecar/), splitting your service into subsets, load balancing strategy for your clients etc.
 
 ## flagger
-Progressive Delivery Operator for Kubernetes, which can control canary lifetime
+[flagger](https://flagger.app/) is a Progressive Delivery Operator for Kubernetes, which can control canary lifetime
 
 <img width="989" alt="image" src="https://user-images.githubusercontent.com/260126/206946846-ee36b585-fd78-4b3c-b69c-52d2fd55609f.png">
