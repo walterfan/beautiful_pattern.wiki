@@ -49,6 +49,6 @@ Flagger's application analysis can be extended with metric queries targeting Pro
 
 Flagger can be configured to [send notifications (opens new window)](https://docs.flagger.app/usage/alerting)to Slack, Microsoft Teams, Discord and Rocket. It will post messages when a deployment has been initialised, when a new revision has been detected and if the canary analysis failed or succeeded.
 
-[#](https://flagger.app/#gitops)
+[gitops](https://flagger.app/#gitops)
 
 <img width="989" alt="image" src="https://user-images.githubusercontent.com/260126/206946846-ee36b585-fd78-4b3c-b69c-52d2fd55609f.png">
