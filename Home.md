@@ -1,5 +1,37 @@
 Welcome to the beautiful_pattern wiki!
 
+# GoF Pattern
+
+## Creational patterns
+* Simple Factory
+* Factory Method
+* Abstract Factory
+* Builder
+* Prototype
+* Singleton
+
+## Structural patterns
+* Adapter
+* Adapter
+* Bridge
+* Composite
+* Decorator
+* Facade
+* Flyweight
+* Proxy
+
+## Behavioural patterns
+* Intepreter
+* Template method
+* Chain of Responsibility
+* Command
+* Iterator
+* Mediator
+* Memento
+* Observer
+* [State](state-pattern)
+* Strategy
+* Visitor
 # Architecture Principle
 
 * [OOP Principle](oop-principle)
