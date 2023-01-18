@@ -24,7 +24,7 @@ Welcome to the beautiful_pattern wiki!
 * Intepreter
 * Template method
 * Chain of Responsibility
-* Command
+* [Command](command-pattern)
 * Iterator
 * Mediator
 * Memento
