@@ -41,7 +41,7 @@ Welcome to the beautiful_pattern wiki!
 * [Event-Driven Architecture](Event-Driven-Architecture)
 * [Pipe and filter Architecture](Pipe-Filter-Architecture)
 * [Publish–Subscribe](Publish–Subscribe)
-
+* [CQRS]
 * Front controller
 * Interceptor
 * MVC
